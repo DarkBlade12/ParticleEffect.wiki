@@ -21,8 +21,8 @@
 * `ParticleEffect.NAME.display(ItemData data, float offsetX, float offsetY, float offsetZ, float speed, int amount, Location center, double range);`
 * `ParticleEffect.NAME.display(ItemData data, float offsetX, float offsetY, float offsetZ, float speed, int amount, Location center, List<Player> players);`
 * `ParticleEffect.NAME.display(ItemData data, float offsetX, float offsetY, float offsetZ, float speed, int amount, Location center, Player... players);`
-* `ParticleEffect.NAME.display(ItemData data, Vector direction, float speed, Location center, double range);
-* `ParticleEffect.NAME.display(ItemData data, Vector direction, float speed, Location center, List<Player> players);
+* `ParticleEffect.NAME.display(ItemData data, Vector direction, float speed, Location center, double range);`
+* `ParticleEffect.NAME.display(ItemData data, Vector direction, float speed, Location center, List<Player> players);`
 * `ParticleEffect.NAME.display(ItemData data, Vector direction, float speed, Location center, Player... players);`
 * `ParticleEffect.NAME.display(BlockData data, float offsetX, float offsetY, float offsetZ, float speed, int amount, Location center, double range);`
 * `ParticleEffect.NAME.display(BlockData data, float offsetX, float offsetY, float offsetZ, float speed, int amount, Location center, List<Player> players);`
