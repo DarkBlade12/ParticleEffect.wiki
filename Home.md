@@ -4,3 +4,5 @@ Hey there guys, I wanna share my ParticleEffect library class which is based on 
 # Classes needed:
 * [ParticleEffect class](https://github.com/DarkBlade12/ParticleEffect/blob/master/src/com/darkblade12/particleeffect/ParticleEffect.java) (Imports of ReflectionUtils are not included, you have to import that by yourself if you don't have this class in the same package as your ParticleEffect class!)
 * [ReflectionUtils class](https://github.com/DarkBlade12/ParticleEffect/blob/master/src/com/darkblade12/particleeffect/ReflectionUtils.java) (now compact and documentated)
+
+# [Project Page](http://bukkit.org/threads/1-8-particleeffect-v1-7.154406/)
